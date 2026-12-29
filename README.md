@@ -29,6 +29,8 @@ To enable the intro, run `omarchy theme bg intro enable`. Hyprland animations mu
 
 Each WebP image measures 6144 × 3456 pixels. The H.264 intro runs for 5.25 seconds at 3840 × 2160 and 24 frames per second.
 
+For a wide screen, open [Pristine](https://bjarneo.github.io/pristine/#heartfire), select a wallpaper and open **Download**. Each wallpaper has a 21:9 file of 5160 × 2160 pixels and a 32:9 file of 7680 × 2160 pixels.
+
 ## Heartfire
 
 Heartfire is the still frame of the Heartfire visualizer of Music, the music player of Omarchy. The intro uses the same visualizer code. The heart rests and beats 4 times, the flames rise, and the last beat sends the wave out. The last frame of the intro is the wallpaper.
